@@ -1,0 +1,97 @@
+{
+  "schema": "synth.asset.changelog/v1",
+  "asset_id": "qualia://poiesis/ngarigu-family-woman-1834/v1",
+  "head_rev": 1,
+  "total_effort_minutes": 0,
+  "revisions": [
+    {
+      "rev_number": 1,
+      "revision_id": "r1",
+      "predecessor_ids": [],
+      "action": "Convert3D",
+      "created_at_epoch_s": 1797935901,
+      "user": {
+        "did": "Timothy Charles Holborn",
+        "display_name": "Timothy Charles Holborn",
+        "role": "Steward",
+        "organization": "Webizen / Qualia",
+        "jurisdiction": "AU",
+        "work_status": "SelfFunded"
+      },
+      "agent": {
+        "agent_id": "agent-synth-mcp",
+        "model_name": "Antigravity Agent",
+        "model_version": "2026-11",
+        "role": "authoring",
+        "within_validated_scope": true
+      },
+      "harness": {
+        "harness_name": "Webizen AI Synth 3D Converter",
+        "synth_version": "0.0.41.32",
+        "synth_binary_sha256": null,
+        "gpu_backend": "native",
+        "quality_profile": "production16"
+      },
+      "source_vibe_sha256": "aff7dbc04fbe17db5cbf61930fa3724e68a80c2f74fd7904dece483cc0af99ba",
+      "outputs_merkle_root": "8e91eb033c1be83933d9165843b8c0063bca61a11c9a9fa55b40ac6555efa07b",
+      "hmc_sha256": null,
+      "epistemic_horizon_q42_sha256": null,
+      "changed_resources": [
+        {
+          "key": "ngarigu_woman_1834_1k-archetype.10d",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "676df3e1e4636f43eafc2e071acfa89081c0dea1ab5cc28f268d58203ff27466",
+          "bytes": 3595392
+        },
+        {
+          "key": "textures/tex_00.png",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "f875f6a40293f1b0bccc5edb92d71d5397ded1992e9301490a727e2de0694359",
+          "bytes": 1464068
+        },
+        {
+          "key": "ngarigu_woman_1834_1k-provenance.n3",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "74d76bee935447613bf2ca7855a7e8a32edd715ed598474fee90d00607f687bd",
+          "bytes": 1091
+        },
+        {
+          "key": "ngarigu_woman_1834_1k-provenance.q42",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "c70d6f34c3779ef90317ea5d3019473ab8307c879db8130cc75d7e723ceb7919",
+          "bytes": 2242
+        },
+        {
+          "key": "manifest.q42.yaml",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "fbaa14e8e33c5fad33c456b5c3b25a1851bc66c1f038f22970253931e07456a3",
+          "bytes": 1299
+        }
+      ],
+      "economics": {
+        "human_effort_minutes": 0,
+        "capital_advanced_cents": 0,
+        "reimbursable_expense_cents": 0,
+        "currency": "AUD",
+        "work_status": "SelfFunded",
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "local_inference": false,
+        "wall_time_ms": 0,
+        "asset_work_units": 0,
+        "peak_ram_bytes": 0,
+        "estimated_energy_joules": null
+      },
+      "license_contract_digest": "b5cd7923e6629fb2eb00a06a0dc35975695ef2dd6ed9abb83c0dd3fde94118b5",
+      "revision_commitment_sha256": "162a0c24148414fb807c746bb6cb9300b732c87f49f3e40b258af07fcb226504",
+      "attestation_kind": "host_build_attestation",
+      "summary": "Converted 3D asset C:\\github\\poiesis\\ngarigu-family-woman-1834\\colab_v1\\ngarigu_woman_1834_1k.glb under license CC-BY-NC-ND-4.0"
+    }
+  ]
+}
