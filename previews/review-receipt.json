@@ -1,0 +1,125 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.5505937337875366,
+      0.9885304570198059,
+      0.26268988847732544
+    ],
+    "bounds_min": [
+      -0.5613677501678467,
+      -1.0007457733154297,
+      -0.26055607199668884
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 3.2994918823242188,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.005387008190155029,
+      -0.00610765814781189,
+      0.0010669082403182983
+    ],
+    "colors": "absent-renderer-default",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 30,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT5",
+    "normals": "absent-renderer-derived",
+    "requested_camera_distance": 3.2994918823242188,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 115504,
+    "vertex_count": 87469,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 3322688,
+    "path": "\\\\?\\C:\\github\\poiesis\\ngarigu-family-woman-1834\\dist\\ngarigu-family-woman-1834.10d",
+    "sha256": "a2d186f1e9cb2bb85014e8be5384c2a0507d7e38528a1900d26f182273d3b66c"
+  },
+  "textures": {
+    "asset_key": "outputs/ngarigu-family-woman-1834.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\ngarigu-family-woman-1834\\dist\\ngarigu-family-woman-1834.hmc",
+    "hmc_sha256": "cb81129309a99ab448101d1f2097af711ddfe4f923aedc2d6e1a8e3d3c66250e",
+    "requested": 1,
+    "resident": 1
+  },
+  "views": [
+    {
+      "bytes": 716896,
+      "camera_distance_applied": 3.2994918823242188,
+      "camera_distance_requested": 3.2994918823242188,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.005387008190155029,
+        -0.00610765814781189,
+        0.0010669082403182983
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 768,
+      "sha256": "91d73e739627df34ba94ca9b72093b4fad73894509d9ca88b0580dce260139e2",
+      "width": 768
+    },
+    {
+      "bytes": 693317,
+      "camera_distance_applied": 3.2994918823242188,
+      "camera_distance_requested": 3.2994918823242188,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.005387008190155029,
+        -0.00610765814781189,
+        0.0010669082403182983
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 768,
+      "sha256": "8a0898243ff7b70b3aca861241d332309a54f19311a19b04d1ad7a89aa29feeb",
+      "width": 768
+    },
+    {
+      "bytes": 720224,
+      "camera_distance_applied": 3.2994918823242188,
+      "camera_distance_requested": 3.2994918823242188,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.005387008190155029,
+        -0.00610765814781189,
+        0.0010669082403182983
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 768,
+      "sha256": "5b6375588bfa2c46e3c45e577e134279f62dd84a1f70e66b913177cc80864b50",
+      "width": 768
+    }
+  ]
+}
