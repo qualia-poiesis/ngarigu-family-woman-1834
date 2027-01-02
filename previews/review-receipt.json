@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 3322688,
-    "path": "\\\\?\\C:\\github\\poiesis\\ngarigu-family-woman-1834\\dist\\ngarigu-family-woman-1834.10d",
+    "path": "ngarigu-family-woman-1834/dist/ngarigu-family-woman-1834.10d",
     "sha256": "a2d186f1e9cb2bb85014e8be5384c2a0507d7e38528a1900d26f182273d3b66c"
   },
   "textures": {
     "asset_key": "outputs/ngarigu-family-woman-1834.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\ngarigu-family-woman-1834\\dist\\ngarigu-family-woman-1834.hmc",
+    "hmc_path": "ngarigu-family-woman-1834/dist/ngarigu-family-woman-1834.hmc",
     "hmc_sha256": "cb81129309a99ab448101d1f2097af711ddfe4f923aedc2d6e1a8e3d3c66250e",
     "requested": 1,
     "resident": 1
